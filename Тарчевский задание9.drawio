@@ -1,0 +1,249 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.15 Chrome/134.0.6998.205 Electron/35.2.1 Safari/537.36" version="26.2.15">
+  <diagram name="Страница — 1" id="ie8hlsgdXMvi55RXLP1B">
+    <mxGraphModel dx="1090" dy="833" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="FKNiQl3ZpCCd6godio48-2" value="&lt;div&gt;Покупатель&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="450" y="80" width="50" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-5" value="Кассир&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="80" width="50" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-6" value="&lt;div&gt;Продавец-&lt;/div&gt;&lt;div&gt;консультант&lt;/div&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="600" y="80" width="50" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-7" value="&lt;div&gt;Повар&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="160" y="80" width="50" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-8" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.4;entryY=1.2;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="FKNiQl3ZpCCd6godio48-43" target="FKNiQl3ZpCCd6godio48-7">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="180" y="680" as="sourcePoint" />
+            <mxPoint x="180" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-9" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.4;entryY=1.2;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="FKNiQl3ZpCCd6godio48-29">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="324.5" y="680" as="sourcePoint" />
+            <mxPoint x="324.5" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-10" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.4;entryY=1.2;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="FKNiQl3ZpCCd6godio48-14">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="474.5" y="680" as="sourcePoint" />
+            <mxPoint x="474.5" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-11" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.4;entryY=1.2;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="FKNiQl3ZpCCd6godio48-12">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="624.5" y="680" as="sourcePoint" />
+            <mxPoint x="624.5" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-13" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="FKNiQl3ZpCCd6godio48-60" target="FKNiQl3ZpCCd6godio48-12">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="624.5" y="680" as="sourcePoint" />
+            <mxPoint x="624.5" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-12" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="615" y="236" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-15" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="FKNiQl3ZpCCd6godio48-18" target="FKNiQl3ZpCCd6godio48-14">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="474.5" y="680" as="sourcePoint" />
+            <mxPoint x="474.5" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-14" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="465" y="235" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-16" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="FKNiQl3ZpCCd6godio48-12" target="FKNiQl3ZpCCd6godio48-14">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="615" y="250" as="sourcePoint" />
+            <mxPoint x="665" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-17" value="1.Консультация&lt;div&gt;покупателя&amp;nbsp;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="510" y="260" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-19" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="FKNiQl3ZpCCd6godio48-30" target="FKNiQl3ZpCCd6godio48-18">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="474.5" y="680" as="sourcePoint" />
+            <mxPoint x="473" y="264" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-26" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="FKNiQl3ZpCCd6godio48-25">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="625" y="681" as="sourcePoint" />
+            <mxPoint x="623" y="276" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-25" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="615" y="380" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-27" value="" style="edgeStyle=segmentEdgeStyle;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="635" y="380" as="sourcePoint" />
+            <mxPoint x="635" y="395" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="660" y="380" />
+              <mxPoint x="660" y="395" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-28" value="4.оформление заказа" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="670" y="380" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-31" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="FKNiQl3ZpCCd6godio48-33" target="FKNiQl3ZpCCd6godio48-30">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="474.5" y="680" as="sourcePoint" />
+            <mxPoint x="475" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-30" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="465" y="380" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-32" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="FKNiQl3ZpCCd6godio48-35" target="FKNiQl3ZpCCd6godio48-29">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="324.5" y="680" as="sourcePoint" />
+            <mxPoint x="324.5" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-29" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="315" y="380" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-34" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="FKNiQl3ZpCCd6godio48-47" target="FKNiQl3ZpCCd6godio48-33">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="474.5" y="680" as="sourcePoint" />
+            <mxPoint x="475" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-33" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="465" y="450" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-36" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="FKNiQl3ZpCCd6godio48-41" target="FKNiQl3ZpCCd6godio48-35">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="324.5" y="680" as="sourcePoint" />
+            <mxPoint x="323" y="416" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-35" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="315" y="450" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-37" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" target="FKNiQl3ZpCCd6godio48-29">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="465" y="380" as="sourcePoint" />
+            <mxPoint x="515" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-39" value="5.оплата заказа" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="350" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-40" value="6.выдача чека" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="420" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-42" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="FKNiQl3ZpCCd6godio48-45" target="FKNiQl3ZpCCd6godio48-41">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="324.5" y="680" as="sourcePoint" />
+            <mxPoint x="325" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-41" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="315" y="520" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-44" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.4;entryY=1.2;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="FKNiQl3ZpCCd6godio48-43">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="180" y="680" as="sourcePoint" />
+            <mxPoint x="180" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-43" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="170" y="520" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-46" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="FKNiQl3ZpCCd6godio48-45">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="324.5" y="680" as="sourcePoint" />
+            <mxPoint x="325" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-45" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="315" y="600" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-48" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="FKNiQl3ZpCCd6godio48-47">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="474.5" y="680" as="sourcePoint" />
+            <mxPoint x="475" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-47" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="465" y="600" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-49" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" target="FKNiQl3ZpCCd6godio48-41">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="190" y="520" as="sourcePoint" />
+            <mxPoint x="240" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-50" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" target="FKNiQl3ZpCCd6godio48-47">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="335" y="600" as="sourcePoint" />
+            <mxPoint x="460" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-51" value="7.выдача заказа" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="490" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-52" value="8.выдача заказа" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="355" y="570" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-53" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" target="FKNiQl3ZpCCd6godio48-33">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="335" y="450" as="sourcePoint" />
+            <mxPoint x="460" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-54" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="465" y="300" width="115" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-18" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="FKNiQl3ZpCCd6godio48-54">
+          <mxGeometry width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-21" value="" style="edgeStyle=segmentEdgeStyle;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="FKNiQl3ZpCCd6godio48-54" target="FKNiQl3ZpCCd6godio48-18">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="20" as="sourcePoint" />
+            <mxPoint x="70" y="30" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="45" />
+              <mxPoint x="45" y="15" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-22" value="2.Выбор товара" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="FKNiQl3ZpCCd6godio48-54">
+          <mxGeometry x="55" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-62" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="FKNiQl3ZpCCd6godio48-54" target="FKNiQl3ZpCCd6godio48-60">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="20" y="40" as="sourcePoint" />
+            <mxPoint x="70" y="-10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-59" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="465" y="340" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-61" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="FKNiQl3ZpCCd6godio48-25" target="FKNiQl3ZpCCd6godio48-60">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="625" y="380" as="sourcePoint" />
+            <mxPoint x="625" y="266" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-60" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="615" y="340" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FKNiQl3ZpCCd6godio48-63" value="3.выбраныйзаказ" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="495" y="349" width="110" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
